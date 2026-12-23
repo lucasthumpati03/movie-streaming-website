@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineWave - Movie Streaming</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">CINE<span>WAVE</span></div>
+
+        <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#trending">Movies</a>
+            <a href="#series">TV Shows</a>
+            <a href="#categories">Categories</a>
+            <a href="#mylist">My List</a>
+        </nav>
+
+        <div class="nav-right">
+            <span class="search">⌕</span>
+            <span class="profile">S</span>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <span class="tag">#1 TRENDING MOVIE</span>
+
+            <h1>THE DARK<br>KNIGHT</h1>
+
+            <div class="movie-info">
+                <span>2025</span>
+                <span>Action</span>
+                <span>2h 32m</span>
+                <span class="rating">★ 9.0</span>
+            </div>
+
+            <p>
+                Experience an unforgettable cinematic journey.
+                A legendary hero rises to protect the city
+                from darkness and chaos.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#trending" class="watch-btn">▶ Watch Now</a>
+                <a href="#mylist" class="list-btn">＋ My List</a>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Trending Movies -->
+    <main class="container">
+
+        <section class="movie-section" id="trending">
+
+            <div class="section-heading">
+                <h2>Trending Now</h2>
+                <a href="#">View All →</a>
+            </div>
+
+            <div class="movie-row">
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" alt="Oppenheimer">
+                    <div class="movie-details">
+                        <h3>Oppenheimer</h3>
+                        <p>2023 · Drama</p>
+                        <span>★ 8.9</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg" alt="Avatar">
+                    <div class="movie-details">
+                        <h3>Avatar</h3>
+                        <p>2022 · Adventure</p>
+                        <span>★ 8.5</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Dune">
+                    <div class="movie-details">
+                        <h3>Dune</h3>
+                        <p>2021 · Sci-Fi</p>
+                        <span>★ 8.7</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg" alt="Spider-Man">
+                    <div class="movie-details">
+                        <h3>Spider-Man</h3>
+                        <p>2023 · Animation</p>
+                        <span>★ 9.1</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/8b8R8l88Qje9dn9OE8PY05Nxl1X.jpg" alt="Interstellar">
+                    <div class="movie-details">
+                        <h3>Interstellar</h3>
+                        <p>2014 · Sci-Fi</p>
+                        <span>★ 9.2</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Action Movies -->
+        <section class="movie-section" id="categories">
+
+            <div class="section-heading">
+                <h2>Action Movies</h2>
+                <a href="#">View All →</a>
+            </div>
+
+            <div class="movie-row">
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/1XDDXPXGiI8id7MrUxK36ke7gkX.jpg" alt="The Super Mario Bros Movie">
+                    <div class="movie-details">
+                        <h3>Super Mario Bros</h3>
+                        <p>2023 · Action</p>
+                        <span>★ 8.2</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg" alt="The Avengers">
+                    <div class="movie-details">
+                        <h3>The Avengers</h3>
+                        <p>2012 · Action</p>
+                        <span>★ 8.4</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/1E5baAaEse26fej7uHcjOgEE2t2.jpg" alt="John Wick">
+                    <div class="movie-details">
+                        <h3>John Wick</h3>
+                        <p>2014 · Action</p>
+                        <span>★ 8.3</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/fiVW06jE7z9YnO4trhaMEdclSiC.jpg" alt="Fast and Furious">
+                    <div class="movie-details">
+                        <h3>Fast X</h3>
+                        <p>2023 · Action</p>
+                        <span>★ 7.8</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/9O1Iy9od7Xk1Y9jvQK2gLzWjT6P.jpg" alt="Movie poster">
+                    <div class="movie-details">
+                        <h3>Mission Impossible</h3>
+                        <p>2023 · Action</p>
+                        <span>★ 8.1</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Comedy Movies -->
+        <section class="movie-section">
+
+            <div class="section-heading">
+                <h2>Comedy Movies</h2>
+                <a href="#">View All →</a>
+            </div>
+
+            <div class="movie-row">
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg" alt="Movie">
+                    <div class="movie-details">
+                        <h3>Comedy Night</h3>
+                        <p>2023 · Comedy</p>
+                        <span>★ 8.0</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg" alt="Joker">
+                    <div class="movie-details">
+                        <h3>Joker</h3>
+                        <p>2019 · Drama</p>
+                        <span>★ 8.8</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/2CAL2433ZeIihfX1Hb2139CX0pW.jpg" alt="Movie">
+                    <div class="movie-details">
+                        <h3>Movie Time</h3>
+                        <p>2022 · Comedy</p>
+                        <span>★ 7.9</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/5bFK5d3mVTAvBCXi5NPWH0tYjKl.jpg" alt="Movie">
+                    <div class="movie-details">
+                        <h3>Adventure Time</h3>
+                        <p>2023 · Comedy</p>
+                        <span>★ 8.2</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- TV Shows -->
+        <section class="movie-section" id="series">
+
+            <div class="section-heading">
+                <h2>Popular TV Shows</h2>
+                <a href="#">View All →</a>
+            </div>
+
+            <div class="movie-row">
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg" alt="Game of Thrones">
+                    <div class="movie-details">
+                        <h3>Game of Thrones</h3>
+                        <p>2011 · Fantasy</p>
+                        <span>★ 9.2</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/7K4mdWaLGF2F4ASb2L12tlya9c9.jpg" alt="Stranger Things">
+                    <div class="movie-details">
+                        <h3>Stranger Things</h3>
+                        <p>2016 · Sci-Fi</p>
+                        <span>★ 8.8</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg" alt="Money Heist">
+                    <div class="movie-details">
+                        <h3>Money Heist</h3>
+                        <p>2017 · Thriller</p>
+                        <span>★ 8.9</span>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/w500/7WUHnWGx5OO145IRxPDUkQSh4C7.jpg" alt="The Witcher">
+                    <div class="movie-details">
+                        <h3>The Witcher</h3>
+                        <p>2019 · Fantasy</p>
+                        <span>★ 8.5</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- My List -->
+        <section class="my-list" id="mylist">
+            <h2>Your Movie Collection</h2>
+            <p>Discover your next favorite movie and enjoy unlimited entertainment.</p>
+            <a href="#trending">Explore Movies →</a>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">CINE<span>WAVE</span></div>
+        <p>© 2026 CineWave. All Rights Reserved.</p>
+        <p>Designed for Movie Lovers.</p>
+    </footer>
+
+</body>
+</html>
